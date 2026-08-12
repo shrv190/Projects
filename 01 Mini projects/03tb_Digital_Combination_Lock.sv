@@ -3,7 +3,7 @@
 // Difficulty level: Beginner
 // Testbench file
 
-// iverilog -o simout.vvp './07_Digital_Combination_Lock_b.sv' './07tb_Digital_Combination_Lock_b.sv' && vvp simout.vvp && gtkwave dcl.vcd
+// iverilog -o simout.vvp './03_Digital_Combination_Lock_b.sv' './03tb_Digital_Combination_Lock_b.sv' && vvp simout.vvp && gtkwave dcl.vcd
 
 `timescale 1ps/1ps
 

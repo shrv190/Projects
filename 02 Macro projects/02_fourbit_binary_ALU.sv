@@ -1,5 +1,5 @@
 //==============================================================================
-// Designer:       https://github.com/dir190 or https://www.linkedin.com/in/dir190/
+// Designer:       https://github.com/shrv190 or https://www.linkedin.com/in/shrv190/
 // 
 // Design Name:    Four bit binary ALU
 // Module Name:    alu_4bit
